@@ -63,10 +63,7 @@ mcp_servers:
 
 ### 3. Restart Hermes
 
-```bash
-launchctl unload ~/Library/LaunchAgents/ai.hermes.gateway-sol.plist
-launchctl load ~/Library/LaunchAgents/ai.hermes.gateway-sol.plist
-```
+
 
 The tools will be available as `mcp_xcode_*` in your agent.
 
